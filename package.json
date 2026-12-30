@@ -1,0 +1,16 @@
+{
+  "name": "shopline-extension-only-template",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "workspaces": [
+    "extensions/*"
+  ],
+  "scripts": {
+    "shopline": "shopline",
+    "build": "shopline app build",
+    "dev": "shopline app dev",
+    "dev:reset": "shopline app dev --reset"
+  },
+  "author": "SHOPLINE"
+}
